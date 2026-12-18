@@ -6,9 +6,9 @@ preview** on the right that updates instantly — no Save button.
 
 ## Tech Stack
 
-- React 19 + JavaScript (JSX, no TypeScript)
+- React 19 + JavaScript (JSX)
 - Vite
-- Plain CSS (no Tailwind)
+- CSS
 
 ## Setup Instructions
 
