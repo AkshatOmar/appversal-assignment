@@ -49,11 +49,21 @@ export function SelectField({ label, value, onChange, options }) {
   )
 }
 
-// On / off switch
+// On / off switch — a real toggle, not a checkbox.
+// The checkbox is hidden; the track + knob are styled to look
+// like a switch, and :checked moves the knob.
 export function Toggle({ label, checked, onChange }) {
   return (
     <label className="toggle">
-      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+      <input
+        type="checkbox"
+        className="toggle-input"
+        checked={checked}
+        onChange={(e) => onChange(e.target.checked)}
+      />
+      <span className="toggle-track">
+        <span className="toggle-knob" />
+      </span>
       <span>{label}</span>
     </label>
   )
