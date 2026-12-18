@@ -33,6 +33,10 @@
 .preview {
   width: 380px;
   flex-shrink: 0;
+  /* Detach the preview from page scrolling: it sticks to the
+     top of the screen while the editor on the left scrolls. */
+  position: sticky;
+  top: 24px;
 }
 
 /* On a small screen, stack the preview below the editor. */
@@ -43,5 +47,8 @@
 
   .preview {
     width: 100%;
+    /* On small screens the preview sits below the editor,
+       so it should scroll normally again. */
+    position: static;
   }
 }
