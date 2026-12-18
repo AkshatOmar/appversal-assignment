@@ -1,0 +1,47 @@
+/* App.css — styles only for the App component (plain CSS, no Tailwind).
+   Loaded from App.jsx with: import './App.css' */
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.app header p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #52525b;
+  margin: 0 0 20px;
+}
+
+/* The main layout: editor on the left, preview on the right. */
+.layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.editor {
+  flex: 1;
+}
+
+.preview {
+  width: 380px;
+  flex-shrink: 0;
+}
+
+/* On a small screen, stack the preview below the editor. */
+@media (max-width: 800px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .preview {
+    width: 100%;
+  }
+}
